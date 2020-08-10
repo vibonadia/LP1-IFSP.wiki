@@ -1,34 +1,43 @@
-<figure class="video_container">
-<iframe width="800" height="500" frameborder="0" src="http://pythontutor.com/iframe-embed.html#code=%23include%3Cstdio.h%3E%0Aint%20main%28%29%20%7B%0A%20%20%0A%20%20int%20n%20%3D%201%3B%0A%20%20%0A%20%20%0A%20%20while%28n%20%3C%3D%205%29%7B%0A%20%20%20%20printf%28%22%25d%5Cn%22,%20n%29%3B%0A%20%20%20%20n%2B%2B%3B%0A%20%20%7D%0A%0A%20%20return%200%3B%0A%7D&codeDivHeight=400&codeDivWidth=350&curInstr=8&origin=opt-frontend.js&py=c&rawInputLstJSON=%5B%5D"> </iframe>
-</figure>
+# O comando WHILE
 
-TESTANDO...
+O comando **while** (que em português significa enquanto) permite que um bloco de comandos seja executado enquanto uma determinada condição for **verdadeira**. Um bloco while possui a seguinte sintaxe:
 
-<figure class="video_container">
+```C
+while ( condição )
+{
+    // comandos que serão executados quando a condição fo verdadeira.
+}
+```
 
-    <iframe src="https://docs.google.com/spreadsheets/d/1jAnvYpRmNu8BISIrkYGTLolOTmlCoKLbuHVWzCXJSY4/pubhtml?widget=true&amp;headers=false">   </iframe>
+No exemplo acima, o bloco de código entre chave é executado enquanto a `condição` for verdadeira (isto é, diferente de 0). Quando a `condição` é falsa o bloco de código entre chaves não é executado.
 
-</figure>
+Para expressarmos uma condição podemos utilizar operadores relacionais (que comparam dois valores) e lógicos. 
 
+Com este comando, podemos reescrever nosso exemplo que imprime 10 números em poucas linhas! Veja o código abaixo:
 
-<table>
-    <tr>
-        <td><iframe src="https://docs.google.com/spreadsheets/d/1jAnvYpRmNu8BISIrkYGTLolOTmlCoKLbuHVWzCXJSY4/pubhtml?widget=true&amp;headers=false"></iframe></td>
-    </tr>
-</table>
+```c
+#include<stdio.h>
 
+int main(){
 
-{::options parse_block_html="false" /}
+    int i = 1;
+    while(i <= 10){
+        printf("%d\n", i);
+        i = i + 1; 
+    }
+    return 0;
+}
+```
+No exemplo acima é criada uma variável do tipo inteiro chamada `i`, atribuído o valor 1 a ela e, enquanto seu valor é menor ou igual a 10 ela é impressa na tela. Note, neste exemplo, que caso o valor de `i` não fosse alterado dentro do bloco que se repete, então este bloco seria executado eternamente (costumamos chamar esses casos de **loops infinitos**). Sempre que escrevemos códigos que possuem comandos de repetição precisamos ficar antentos ao ponto de **parada deles**!
 
-<div class="center">
+# Operadores de incremento e decremento
 
-<blockquote class="twitter-tweet" data-partner="tweetdeck"><p lang="en" dir="ltr">Thanks to <a href="https://twitter.com/gitlab">@gitlab</a> for joining <a href="https://twitter.com/RailsGirlsCluj">@RailsGirlsCluj</a>! <a href="https://t.co/NOoiqDWKVY">pic.twitter.com/NOoiqDWKVY</a></p>&mdash; RailsGirlsCluj (@RailsGirlsCluj) <a href="https://twitter.com/RailsGirlsCluj/status/784847271645028352">October 8, 2016</a></blockquote>
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
+Nos exemplos acima, para alteramos o valor da variável i, utilizamos a operação `i = i + 1`. Outra forma de somar ou subtrair uma unidade no valor de uma variável é utilizarmos os operadores de incremento ou decremento. Veja na tabela abaixo quais são esses operadores e seus significados.
 
-
-<div class="center">
-
-    <iframe src="https://docs.google.com/spreadsheets/d/1jAnvYpRmNu8BISIrkYGTLolOTmlCoKLbuHVWzCXJSY4/pubhtml?widget=true&amp;headers=false"> 
-    </iframe>
-
-</div>
+Operador      | Significado
+------------- | ------
+`numero++ `   | Soma 1 unidade na variável numero. Equivalente a: `numero = numero + 1`
+`numero-- `   | Subtrai 1 unidade da variável numero. Equivalente a: `numero = numero - 1`
+`numero+=k `  | Soma k unidades na variável numero. Equivalente a: `numero = numero + k`
+`numero /= k` | Divide a variável numero por k. Equivalente a: `numero = numero / k`
+`numero *= k` | Multiplica a variável numero por k. Equivalente a: `numero = numero * k`
