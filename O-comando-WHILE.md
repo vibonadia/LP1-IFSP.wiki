@@ -81,3 +81,34 @@ int main(){
     return 0;
 }	
 ```
+
+# O comando CONTINUE
+
+O comando **continue** (continuar) reinicia imediatamente a execução do bloco de uma estrutura de repetição. Ao ser executado, o comando continue não espera o término da execução do restante do bloco. Ao invés disso retorna imediatamente para avaliar a condição de parada do comando de repetição. Caso a condição seja verdadeira então o bloco será executado novamente, caso contrário, o bloco é finalizado.
+
+## Exemplo de uso do comando CONTINUE
+
+O programa abaixo imprime os números de 1 até 10, porém antes de imprimir um número ele pergunta ao usuário se ele deseja imprimir o próximo número. Caso o usuário informe que deseja, então o número é impresso. Caso contrário, o programa "pula" para o próximo número.
+
+```c
+#include<stdio.h>
+
+int main(){
+
+    int i = 0;
+    int opcao;
+    while(i <= 10){
+
+        i++;
+        printf("Você deseja que o próximo número seja impresso (1 - sim / 0 - não)? ");
+        scanf("%d", &opcao);
+
+        if(opcao == 0)
+            continue;
+
+        printf("%d\n", i);
+    }
+
+    return 0;
+}	
+```
