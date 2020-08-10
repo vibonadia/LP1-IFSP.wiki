@@ -41,3 +41,36 @@ Operador      | Significado
 `numero+=k `  | Soma k unidades na variável numero. Equivalente a: `numero = numero + k`
 `numero /= k` | Divide a variável numero por k. Equivalente a: `numero = numero / k`
 `numero *= k` | Multiplica a variável numero por k. Equivalente a: `numero = numero * k`
+
+# O comando BREAK
+
+O comando **break** (pausa) é uma forma de terminar imediatamente a execução de um bloco controlado por uma estrutura de repetição (ele pode ser usado junto com os comandos `while`, `do...while` e `for`), sem a necessidade de esperar a próxima avaliação da condição. Este comando é útil quando fica evidente que as demais repetições não produzirão novos resultados.
+
+## Exemplo de uso do comando BREAK
+
+O programa abaixo imprime os números de 1 até 10, porém antes de imprimir um número ele pergunta ao usuário se ele deseja imprimir o próximo número. Caso o usuário informe que deseja, então o número é impresso. Caso contrário, o programa o bloco `while` é encerrado.
+
+```c
+#include<stdio.h>
+
+int main(){
+
+    int i = 1;
+    int opcao;
+
+    while(i <= 10){
+        printf("Você deseja imprimir o próximo número (1 - sim / 0 - não)? ");
+        scanf("%d", &opcao);
+
+        if(opcao == 0)
+            break;
+
+        printf("%d\n", i);
+        i++;
+    }
+
+    printf("Fim do programa!\n");
+
+    return 0;
+}	
+```
