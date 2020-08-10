@@ -30,9 +30,16 @@ int main(){
 ```
 No exemplo acima é criada uma variável do tipo inteiro chamada `i`, atribuído o valor 1 a ela e, enquanto seu valor é menor ou igual a 10 ela é impressa na tela. Note, neste exemplo, que caso o valor de `i` não fosse alterado dentro do bloco que se repete, então este bloco seria executado eternamente (costumamos chamar esses casos de **loops infinitos**). Sempre que escrevemos códigos que possuem comandos de repetição precisamos ficar antentos ao ponto de **parada deles**!
 
+
+## Exemplo de execução do comando while
+
+A figura a seguir apresenta um exemplo de execução de um programa que imprime os números de 1 até 4.
+
+![exemplo de execução do comando while](https://github.com/vibonadia/LP1-IFSP/blob/master/figuras/while.gif)
+
 # Operadores de incremento e decremento
 
-Nos exemplos acima, para alteramos o valor da variável i, utilizamos a operação `i = i + 1`. Outra forma de somar ou subtrair uma unidade no valor de uma variável é utilizarmos os operadores de incremento ou decremento. Veja na tabela abaixo quais são esses operadores e seus significados.
+No nosso primeiro exemplo de uso do comando while, para alteramos o valor da variável i, utilizamos a operação `i = i + 1`. Outra forma de somar ou subtrair uma unidade no valor de uma variável é utilizarmos os operadores de incremento ou decremento. Veja na tabela abaixo quais são esses operadores e seus significados.
 
 Operador      | Significado
 ------------- | ------
