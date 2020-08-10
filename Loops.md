@@ -14,6 +14,10 @@ printf("8");
 printf("9");
 printf("10");
 ```
-Escrever 10 linhas de código para resolver este problema não parece algo muito prático. Agora imagine uma programa que imprime os números de 1 até 10000. Utilizar a mesma estratégia do exemplo acima torna-se inviável!
+Escrever 10 linhas de código para resolver este problema não parece algo muito prático. Agora imagine uma programa que imprime os números de 1 até 10000. Utilizar a mesma estratégia do exemplo acima torna-se inviável! Existe uma forma de extraírmos um "modelo" das linhas de código acima e então repetir esse modelo diversas vezes. Algo como por exemplo:
 
-Quando nos deparamos com problemas como estes, em que precisamos repetir tarefas, podemos utilizar os **comandos de repetição**. Em C existem três comandos que permitem repetir trechos de código: `while`, `do...while` e `for`.
+```c
+printf(numero);
+```
+
+A resposta para a pergunta anterior é SIM! Quando nos deparamos com problemas como estes, em que precisamos repetir tarefas, podemos utilizar os **comandos de repetição** e com isso evitamos o trabalho de escrever tantas linhas de código. Em C existem três comandos que permitem repetir trechos de código: `while`, `do...while` e `for`.
