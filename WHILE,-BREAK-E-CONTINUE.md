@@ -9,7 +9,7 @@ while ( condição )
 }
 ```
 
-No exemplo acima, o bloco de código entre chave é executado enquanto a `condição` for verdadeira (isto é, diferente de 0). Quando a `condição` é falsa o bloco de código entre chaves não é executado.
+No exemplo acima, o bloco de código entre chave é executado enquanto a `condição` for verdadeira (isto é, diferente de 0). Quando a `condição` é falsa o bloco de código não é executado.
 
 Para expressarmos uma condição podemos utilizar operadores relacionais (que comparam dois valores) e lógicos. 
 
