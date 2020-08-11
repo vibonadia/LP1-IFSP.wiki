@@ -106,3 +106,8 @@ int main(){
 }
 ```
 
+## Exemplos  de uso do comando FOR
+
+* [Exemplo 1](http://pythontutor.com/c.html#code=%23include%20%3Cstdio.h%3E%0A%0Aint%20main%28%29%20%0A%7B%0A%20%20%20%20int%20i,%20tam_linha%3B%0A%20%20%20%20%20%20tam_linha%20%3D%204%3B%0A%0A%20%20%20%20%20%20for%20%28i%20%3D%200%3B%20i%20%3C%20tam_linha%3B%20i%2B%2B%29%20%0A%20%20%20%20%7B%0A%20%20%20%20%20%20%20%20printf%20%28%22*%22%29%3B%0A%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20printf%20%28%22%5Cn%22%29%3B%0A%20%20%20%20return%200%3B%0A%7D&curInstr=0&mode=display&origin=opt-frontend.js&py=c&rawInputLstJSON=%5B%5D)
+* [Exemplo 2](http://pythontutor.com/c.html#code=%23include%20%3Cstdio.h%3E%0A%0Aint%20main%28%29%20%0A%7B%0A%20%20%20%20int%20i,%20j,%20base%3B%0A%20%20%20%20%20%20%0A%20%20%20%20%20%20base%20%3D%205%3B%0A%0A%20%20%20%20%20%20for%20%28j%20%3D%201%3B%20j%20%3C%3D%20base%3B%20j%2B%2B%29%20%0A%20%20%20%20%7B%0A%20%20%20%20%20%20%20%20for%20%28i%20%3D%201%3B%20i%20%3C%3D%20j%3B%20i%2B%2B%29%0A%20%20%20%20%20%20%20%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20printf%20%28%22*%22%29%3B%0A%20%20%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20printf%20%28%22%5Cn%22%29%3B%20%20%20%20%0A%20%20%20%20%20%20%7D%0A%20%20%20%20return%200%3B%0A%7D&curInstr=46&mode=display&origin=opt-frontend.js&py=c&rawInputLstJSON=%5B%5D)
+
